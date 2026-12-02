@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serine Ouchaou – Support informatique, Systèmes & Réseaux</title>
+<meta name="description" content="Portfolio de Serine Ouchaou, étudiante en BTS SIO option SISR à l'EFREI Paris, à la recherche d'un stage (16 juin – 21 juillet 2027) puis d'une alternance en support informatique N1/N2 à partir de septembre 2027.">
+<meta property="og:title" content="Serine Ouchaou – Support informatique, Systèmes & Réseaux">
+<meta property="og:description" content="Étudiante en BTS SIO SISR à l'EFREI Paris. Stage du 16 juin au 21 juillet 2027, puis alternance en support informatique N1/N2 en septembre 2027.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231d4ed8'/><text x='50' y='68' font-size='56' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'>SO</text></svg>">
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-soft: #f8fafc;
+    --text: #1e293b;
+    --muted: #64748b;
+    --accent: #1d4ed8;
+    --accent-soft: #dbeafe;
+    --card: #ffffff;
+    --border: #e2e8f0;
+    --shadow: 0 1px 3px rgba(15, 23, 42, .08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b1120;
+      --bg-soft: #0f172a;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #60a5fa;
+      --accent-soft: #1e3a8a;
+      --card: #111c33;
+      --border: #26344f;
+      --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+  .skip {
+    position: absolute; left: -999px; top: 8px;
+    background: var(--accent); color: #fff; padding: 8px 14px; border-radius: 6px;
+  }
+  .skip:focus { left: 8px; z-index: 100; }
+
+  /* Navigation */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; gap: 16px; flex-wrap: wrap; }
+  nav .brand { font-weight: 700; text-decoration: none; color: var(--text); }
+  nav .links a { margin-left: 18px; color: var(--muted); text-decoration: none; font-weight: 500; font-size: .95rem; }
+  nav .links a:hover { color: var(--accent); }
+
+  /* Hero */
+  header { padding: 64px 0 48px; background: var(--bg-soft); border-bottom: 1px solid var(--border); }
+  .badge {
+    display: inline-block; font-size: .85rem; font-weight: 600;
+    padding: 4px 12px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent); margin-bottom: 16px;
+  }
+  h1 { margin: 0 0 6px; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; }
+  .role { color: var(--accent); font-weight: 600; font-size: 1.15rem; margin: 0 0 18px; }
+  .intro { max-width: 640px; margin: 0 0 28px; color: var(--muted); font-size: 1.05rem; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; padding: 11px 20px; border-radius: 8px;
+    text-decoration: none; font-weight: 600; border: 1px solid var(--accent);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(29, 78, 216, .2); }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.secondary { color: var(--accent); background: transparent; }
+
+  /* Sections */
+  section { padding: 48px 0; border-bottom: 1px solid var(--border); }
+  section:last-of-type { border-bottom: none; }
+  h2 { margin: 0 0 6px; font-size: 1.6rem; }
+  .sub { margin: 0 0 24px; color: var(--muted); }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 20px; box-shadow: var(--shadow);
+  }
+  .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+  .card p { margin: 0 0 12px; color: var(--muted); font-size: .95rem; }
+  .card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: .95rem; }
+  .card li { margin-bottom: 3px; }
+  .status {
+    display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .03em;
+    text-transform: uppercase; padding: 2px 9px; border-radius: 999px;
+    border: 1px solid var(--border); color: var(--muted); margin-bottom: 10px;
+  }
+  .status.live { color: var(--accent); border-color: var(--accent); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .tags li {
+    font-size: .78rem; padding: 2px 9px; border-radius: 6px;
+    background: var(--accent-soft); color: var(--accent); font-weight: 500;
+  }
+
+  /* Parcours */
+  .timeline { border-left: 2px solid var(--border); padding-left: 22px; margin-left: 6px; }
+  .tl-item { position: relative; margin-bottom: 26px; }
+  .tl-item::before {
+    content: ""; position: absolute; left: -29px; top: 7px;
+    width: 12px; height: 12px; border-radius: 50%;
+    background: var(--accent); border: 2px solid var(--bg);
+  }
+  .tl-item strong { display: block; }
+  .tl-item .date { color: var(--muted); font-size: .9rem; }
+  .tl-item p { margin: 6px 0 0; color: var(--muted); font-size: .95rem; }
+
+  footer { padding: 32px 0 56px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--border); }
+
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn { transition: none; }
+  }
+  @media (max-width: 560px) {
+    nav .links a { margin: 0 14px 0 0; }
+    header { padding: 44px 0 36px; }
+  }
+  @media print {
+    nav, .buttons, .skip { display: none; }
+    header { background: none; }
+    section { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#">Serine Ouchaou</a>
+    <div class="links">
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <span class="badge">Stage 16 juin – 21 juillet 2027 · Alternance septembre 2027</span>
+    <h1>Serine Ouchaou</h1>
+    <p class="role">Support informatique · Systèmes & Réseaux</p>
+    <p class="intro">
+      Étudiante en BTS SIO option SISR à l'EFREI Paris, je recherche un stage du
+      16 juin au 21 juillet 2027, puis une alternance en support informatique
+      (N1/N2) à partir de septembre 2027, au rythme de 2 jours en école et
+      3 jours en entreprise. J'aime comprendre une panne de bout
+      en bout et aider les utilisateurs à reprendre leur travail rapidement.
+    </p>
+    <div class="buttons">
+      <a class="btn primary" href="cv-serine-ouchaou.pdf">Télécharger mon CV (PDF)</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/serine-ouchaou">LinkedIn</a>
+      <a class="btn secondary" href="mailto:serine.ouchaou@efrei.net">Me contacter</a>
+    </div>
+  </div>
+</header>
+
+<main id="contenu" class="wrap">
+
+  <section id="competences">
+    <h2>Compétences</h2>
+    <p class="sub">Ce que je pratique en cours, en projet et en stage.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Support & Helpdesk</h3>
+        <ul>
+          <li>Assistance aux utilisateurs, gestion des tickets</li>
+          <li>Diagnostic de pannes matérielles et logicielles</li>
+          <li>Windows 10/11, Microsoft 365</li>
+          <li>Déploiement de postes et périphériques</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Systèmes & Virtualisation</h3>
+        <ul>
+          <li>Administration Linux (Debian, Kali)</li>
+          <li>VirtualBox, VMware</li>
+          <li>Serveur web Apache sur machine virtuelle</li>
+          <li>Windows Server (notions)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Réseaux & Sécurité</h3>
+        <ul>
+          <li>TCP/IP, DNS, DHCP, Wi-Fi</li>
+          <li>Analyse de trafic (Wireshark), scans Nmap</li>
+          <li>Contrôle des accès SSH par clés</li>
+          <li>Durcissement système (hardening)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Outils & Langages</h3>
+        <ul>
+          <li>GLPI (Apache, MariaDB, PHP)</li>
+          <li>SSH, Git / GitHub</li>
+          <li>Python, SQL, scripting shell basique</li>
+          <li>HTML5 / CSS3</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets">
+    <h2>Projets</h2>
+    <p class="sub">Projets menés depuis la rentrée en BTS SIO et projets personnels.</p>
+    <div class="grid">
+
+      <article class="card">
+        <span class="status">BTS SIO</span>
+        <h3>Déploiement de GLPI</h3>
+        <p>Installation de GLPI, outil de gestion de parc informatique et de tickets de support, sur une machine virtuelle Linux avec Apache, MariaDB et PHP.</p>
+        <ul class="tags"><li>GLPI</li><li>Linux</li><li>Apache</li><li>MariaDB</li><li>PHP</li></ul>
+      </article>
+
+      <article class="card">
+        <span class="status">BTS SIO</span>
+        <h3>Machine virtuelle en serveur web</h3>
+        <p>Transformation d'une machine virtuelle Linux en serveur web fonctionnel avec Apache.</p>
+        <ul class="tags"><li>Linux</li><li>Apache</li><li>Virtualisation</li></ul>
+      </article>
+
+      <article class="card">
+        <span class="status">BTS SIO</span>
+        <h3>Administration à distance via SSH</h3>
+        <p>Prise de contrôle d'une machine distante en SSH, avec authentification par clés SSH pour sécuriser les accès.</p>
+        <ul class="tags"><li>SSH</li><li>Clés SSH</li><li>Linux</li><li>Sécurité</li></ul>
+      </article>
+
+      <article class="card">
+        <span class="status">BTS SIO</span>
+        <h3>Sécurité réseau et analyse de trafic</h3>
+        <p>Capture et analyse du trafic réseau avec Wireshark pour comprendre les échanges et repérer les comportements anormaux.</p>
+        <ul class="tags"><li>Wireshark</li><li>Réseau</li><li>Analyse de trafic</li><li>Sécurité</li></ul>
+      </article>
+
+      <article class="card">
+        <span class="status">Projet personnel</span>
+        <h3>Audit de sécurité & hardening réseau</h3>
+        <p>Analyse d'un réseau local, scans de vulnérabilités avec Nmap, fermeture des ports superflus et durcissement des configurations.</p>
+        <ul class="tags"><li>Nmap</li><li>Hardening</li><li>Réseau</li></ul>
+      </article>
+
+      <article class="card">
+        <span class="status live">En cours</span>
+        <h3>Extension anti-phishing</h3>
+        <p>Extension de navigateur en Python et JavaScript qui détecte les URL suspectes. Versionnée avec Git / GitHub.</p>
+        <ul class="tags"><li>Python</li><li>JavaScript</li><li>Git</li></ul>
+        <!-- Quand ton dépôt est propre, ajoute le lien :
+        <p style="margin-top:12px"><a href="https://github.com/TON-PSEUDO/TON-DEPOT">Voir le code sur GitHub</a></p> -->
+      </article>
+
+    </div>
+  </section>
+
+  <section id="parcours">
+    <h2>Parcours</h2>
+    <p class="sub">Formation et expérience.</p>
+    <div class="timeline">
+      <div class="tl-item">
+        <strong>BTS SIO option SISR</strong>
+        <span class="date">EFREI Paris · 2026 – présent</span>
+      </div>
+      <div class="tl-item">
+        <strong>Technicienne Support & SAV Informatique (stage)</strong>
+        <span class="date">Boutique informatique, Algérie · fév. – mai 2024</span>
+        <p>Prise en charge des incidents utilisateurs, diagnostic de pannes matérielles et logicielles, installation et configuration de postes de travail.</p>
+      </div>
+      <div class="tl-item">
+        <strong>Cycle préparatoire intégré / L1 Mathématiques & Informatique</strong>
+        <span class="date">EPITA Paris-Villejuif & Université de Strasbourg · 2024 – 2026</span>
+      </div>
+      <div class="tl-item">
+        <strong>Baccalauréat général (spécialités scientifiques)</strong>
+        <span class="date">Lycée Alexandre Dumas, Alger · 2024</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="sub">Je réponds volontiers aux propositions de stage, d'alternance et d'échange.</p>
+    <p>
+      E-mail : <a href="mailto:serine.ouchaou@efrei.net">serine.ouchaou@efrei.net</a><br>
+      LinkedIn : <a href="https://www.linkedin.com/in/serine-ouchaou">linkedin.com/in/serine-ouchaou</a>
+    </p>
+    <p>Langues : français (langue maternelle), anglais (B1/B2 technique), arabe (courant), espagnol (notions).</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Serine Ouchaou · Portfolio réalisé en HTML et CSS</div>
+</footer>
+
+</body>
+</html>
